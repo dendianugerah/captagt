@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+coverage/
+.playwright/
+test-results/
+playwright-report/
+captures/
+*.png
+*.jpg
+linear-auth-state.json
